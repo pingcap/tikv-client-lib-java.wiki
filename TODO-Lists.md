@@ -1,8 +1,8 @@
 For now it's still a very "raw" client, we need below tasks to be done:
 1. Exception handling according to TiKV behavior and more specific Exception with code if needed. For now only two kinds of two Exceptions. Also might consider some error to be checked exception.
-* gRPC Exception code mapping to different behavior.
-* Consider more specific Exception types if needed.
-* Lock Resolve
+..* gRPC Exception code mapping to different behavior.
+..* Consider more specific Exception types if needed.
+..* Lock Resolve
 
 2. More types to be added: finish Long / String with tests. And finish all other types. This involves encoding and decoding details and you might need to read TiDB's code (mostly in util/codec/codec.go)
 * Other integer types
