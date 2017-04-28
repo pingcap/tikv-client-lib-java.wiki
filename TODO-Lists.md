@@ -20,3 +20,5 @@ For now it's still a very "raw" client, we need below tasks to be done:
 
 4. Catalog
 	* Need cache layer for meta data
+
+The project uses a lot of [Guava](https://github.com/google/guava) stuff and it will heavily change the coding style sometimes. It's preferred to keep the same.
